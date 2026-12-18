@@ -1,0 +1,10 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+
+# Unused data and generated model
+gender_submission.csv
+titanic.zip
+*.pkl
